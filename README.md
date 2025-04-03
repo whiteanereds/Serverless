@@ -1,4 +1,4 @@
-## Paste your proxies inside local_proxies.txt and the User ID inside user_id.txt
+# AI_Collection
 
 
 # How to Get GRASS User ID
